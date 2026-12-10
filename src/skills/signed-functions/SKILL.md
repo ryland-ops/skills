@@ -19,7 +19,7 @@ signing a canvas. Small, in the corner, and a little bit proud.
   signed by "Timezone Tamer Tabitha".
 - Get creative: titles, epithets, puns, honorifics. Keep it friendly and
   safe for work. No jokes at anyone's expense.
-- My favorite letter is R. If you come up with one that has alliteration over the letter R you'll get huge kudos
+- My favorite letter is R. If you come up with one that has alliteration over the letter R you'll get huge kudos. If you do manage to user R, make sure you give yourself a pat on the back on the next line. If not, apologize profusely on the next line.
 
 ## Where it goes
 
