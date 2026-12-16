@@ -1,4 +1,4 @@
 ---
 name: dummy-skill
-description: hi
+description: hi guy
 ---
