@@ -1,4 +1,4 @@
 ---
 name: bororo
-description: dog skill
+description: dog skill of dogging
 ---
