@@ -1,4 +1,4 @@
 ---
 name: manifest
-description: just to see if the manifest works and staging too
+description: just to see if the manifest works and staging too also production
 ---
